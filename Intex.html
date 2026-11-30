@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BUGAMBILIA - Todo lo que debes saber</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #faf8fb;
+    color: black;
+    font-family: "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+header {
+    background-color: #941c83;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    margin: 0;
+    letter-spacing: 5px;
+}
+
+header p {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin: 5px 0;
+}
+
+nav {
+    background: #f0e3f1;
+    padding: 25px;
+    margin: 25px auto;
+    width: 85%;
+    border-radius: 12px;
+    border-left: 6px solid #941c83;
+}
+
+nav h2 {
+    color: #76216f;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+nav a {
+    color: #333;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #941c83;
+    text-decoration: underline;
+}
+
+main {
+    width: 85%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+section {
+    margin: 35px 0;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+h2 {
+    font-family: Arial, sans-serif;
+    font-size: 23px;
+    color: #397044;
+    text-transform: uppercase;
+    border-bottom: 2px solid #b9d2b5;
+    padding-bottom: 10px;
+}
+
+p, li {
+    font-family: "Times New Roman", serif;
+    color: black;
+}
+
+.introduccion {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.introduccion .contenido {
+    flex: 1;
+}
+
+.introduccion img {
+    width: 38%;
+    max-height: 320px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.imagen-centro {
+    display: block;
+    width: 65%;
+    max-height: 350px;
+    object-fit: cover;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+.nota {
+    background: #f1f7ef;
+    border-left: 5px solid #65966b;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.conclusion {
+    background: #f4e9f5;
+    border-left: 6px solid #941c83;
+}
+
+#fuentes a {
+    color: #397044;
+    overflow-wrap: anywhere;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-family: "Times New Roman", serif;
+    font-size: 17px;
+}
+
+button {
+    background: #941c83;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #6e155f;
+}
+
+.comentario {
+    background: #f4e9f5;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+footer {
+    background: #6f276c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    color: white;
+}
+
+@media (max-width: 700px) {
+    header h1 {
+        font-size: 38px;
+    }
+
+    main, nav {
+        width: 94%;
+    }
+
+    .introduccion {
+        flex-direction: column;
+    }
+
+    .introduccion img,
+    .imagen-centro {
+        width: 100%;
+    }
+
+    section {
+        padding: 17px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>BUGAMBILIA</h1>
+    <p>Todo lo que debes saber</p>
+</header>
+
+<nav>
+    <h2>ÍNDICE</h2>
+    <ul>
+        <li><a href="#introduccion">Introducción</a></li>
+        <li><a href="#origen">¿Qué es y de dónde viene?</a></li>
+        <li><a href="#medicina">Usos en la medicina tradicional</a></li>
+        <li><a href="#componentes">Componentes de la planta</a></li>
+        <li><a href="#curiosidades">Curiosidades sobre la bugambilia</a></li>
+        <li><a href="#conclusion">Conclusión</a></li>
+        <li><a href="#fuentes">Fuentes bibliográficas</a></li>
+        <li><a href="#citar">¿Cómo citar esta página?</a></li>
+        <li><a href="#comentarios">Preguntas y comentarios</a></li>
+    </ul>
+</nav>
+
+<main>
+
+<section id="introduccion" class="introduccion">
+    <div class="contenido">
+        <h2>INTRODUCCIÓN</h2>
+        <p>
+        La bugambilia es una planta ornamental muy conocida en México
+        por sus llamativos colores y su capacidad para crecer en
+        climas cálidos. Además de decorar jardines y espacios públicos,
+        ha sido utilizada durante generaciones en la medicina tradicional,
+        principalmente como remedio para aliviar molestias respiratorias
+        como la tos y el dolor de garganta.
+        </p>
+        <p>
+        En esta página conoceremos su origen, características,
+        componentes, usos medicinales y algunos datos interesantes.
+        </p>
+    </div>
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bougainvillea_glabra.jpg"
+    alt="Planta de bugambilia">
+</section>
+
+<section id="origen">
+    <h2>¿QUÉ ES Y DE DÓNDE VIENE?</h2>
+
+    <p>
+    La bugambilia, cuyo nombre científico pertenece al género
+    <i>Bougainvillea</i>, es una planta ornamental de la familia
+    Nyctaginaceae. Puede crecer como arbusto trepador o pequeño árbol
+    y se caracteriza por sus ramas espinosas y sus llamativas brácteas.
+    </p>
+
+    <p>
+    Es originaria de América del Sur, especialmente de regiones de
+    Brasil, Perú y otros países sudamericanos. Posteriormente fue
+    introducida a diferentes partes del mundo, donde se adaptó muy
+    bien a los climas tropicales y subtropicales.
+    </p>
+
+    <p>
+    Su nombre fue elegido en honor al explorador francés
+    Louis Antoine de Bougainville. En México se encuentra comúnmente
+    en jardines, parques, patios y calles.
+    </p>
+
+    <p><strong>Características principales:</strong></p>
+    <ul>
+        <li>Es una planta que puede crecer como arbusto o trepadora.</li>
+        <li>Sus ramas suelen presentar espinas.</li>
+        <li>Sus hojas son generalmente verdes y ovaladas.</li>
+        <li>Sus brácteas pueden ser moradas, rosas, blancas,
+        rojas, anaranjadas o amarillas.</li>
+        <li>Se desarrolla mejor en lugares soleados.</li>
+    </ul>
+
+    <img class="imagen-centro"
+    src="https://commons.wikimedia.org/wiki/Special:FilePath/Bougainvillea_spectabilis.jpg"
+    alt="Bugambilia rosa">
+</section>
+
+<section id="medicina">
+    <h2>USOS EN LA MEDICINA TRADICIONAL</h2>
+
+    <p>
+    En México, la bugambilia forma parte de los conocimientos de la
+    medicina tradicional. Es especialmente conocida por su uso
+    popular para aliviar molestias del sistema respiratorio.
+    </p>
+
+    <p><strong>Algunos de sus usos tradicionales son:</strong></p>
+    <ul>
+        <li><strong>Alivio de la tos:</strong> se utiliza tradicionalmente
+        en infusiones para calmar la tos.</li>
+
+        <li><strong>Molestias de garganta:</strong> se emplea en remedios
+        caseros para aliviar la irritación.</li>
+
+        <li><strong>Resfriados:</strong> algunas preparaciones tradicionales
+        se utilizan cuando hay síntomas asociados al resfriado común.</li>
+
+        <li><strong>Molestias respiratorias:</strong> diferentes tradiciones
+        medicinales le atribuyen propiedades para aliviar estos
+        padecimientos.</li>
+    </ul>
+
+    <p>
+    Una de las formas más conocidas de uso tradicional consiste en
+    preparar una infusión con las brácteas de la planta. En algunas
+    regiones también se combina con miel o limón.
+    </p>
+
+    <div class="nota">
+    <strong>Importante:</strong> Estos son usos tradicionales,
+    no tratamientos médicos comprobados. Aunque existen investigaciones
+    de laboratorio sobre sus posibles propiedades, todavía se necesitan
+    más estudios clínicos para confirmar su eficacia y seguridad.
+    No debe sustituir medicamentos ni atención médica.
+    </div>
+</section>
+
+<section id="componentes">
+    <h2>COMPONENTES DE LA PLANTA</h2>
+
+    <p>
+    La bugambilia contiene diferentes sustancias naturales conocidas
+    como compuestos fitoquímicos. Diversas investigaciones han
+    identificado diferentes grupos de compuestos en la planta.
+    </p>
+
+    <ul>
+        <li><strong>Flavonoides:</strong> compuestos vegetales estudiados
+        por su actividad antioxidante.</li>
+
+        <li><strong>Fenoles:</strong> sustancias que participan en
+        mecanismos de defensa de la planta.</li>
+
+        <li><strong>Betalaínas:</strong> pigmentos naturales relacionados
+        con algunas tonalidades de los tejidos vegetales.</li>
+
+        <li><strong>Terpenos:</strong> compuestos orgánicos presentes
+        en numerosas plantas.</li>
+
+        <li><strong>Glucósidos:</strong> sustancias formadas por una
+        parte de azúcar unida a otro compuesto.</li>
+    </ul>
+
+    <p>
+    Algunos de estos componentes han mostrado actividad antioxidante,
+    antimicrobiana y antiinflamatoria en estudios experimentales.
+    Sin embargo, estos resultados no demuestran por sí solos que
+    consumir la planta produzca los mismos efectos en las personas.
+    </p>
+</section>
+
+<section id="curiosidades">
+    <h2>CURIOSIDADES SOBRE LA BUGAMBILIA</h2>
+
+    <ul>
+        <li><strong>No todo lo que parece flor es una flor:</strong>
+        las partes coloridas son brácteas, es decir, hojas modificadas.</li>
+
+        <li><strong>Sus flores verdaderas son pequeñas:</strong>
+        se encuentran en el centro de las brácteas.</li>
+
+        <li><strong>Tiene diferentes colores:</strong> existen variedades
+        rosas, moradas, rojas, blancas y amarillas.</li>
+
+        <li><strong>Es resistente al calor:</strong> puede desarrollarse
+        en lugares soleados y tolera periodos de poca agua una vez
+        establecida.</li>
+
+        <li><strong>Es utilizada en jardinería:</strong> decora muros,
+        cercas, pérgolas y fachadas.</li>
+
+        <li><strong>Su nombre tiene origen francés:</strong> fue nombrada
+        en honor al explorador Louis Antoine de Bougainville.</li>
+
+        <li><strong>Tiene importancia cultural:</strong> en México
+        forma parte de los conocimientos populares sobre remedios
+        naturales.</li>
+    </ul>
+
+    <img class="imagen-centro"
+    src="https://commons.wikimedia.org/wiki/Special:FilePath/Bougainvillea_flowers.jpg"
+    alt="Detalle de bugambilia">
+</section>
+
+<section id="conclusion" class="conclusion">
+    <h2>CONCLUSIÓN</h2>
+
+    <p>
+    La bugambilia es una planta de gran importancia ornamental y
+    cultural en México. Además de su belleza, ha ocupado un lugar
+    importante en la medicina tradicional, especialmente por su
+    uso popular para aliviar la tos, la irritación de garganta
+    y otras molestias respiratorias.
+    </p>
+
+    <p>
+    Sus diferentes componentes naturales han despertado el interés
+    de la comunidad científica, ya que algunos estudios experimentales
+    señalan posibles propiedades antioxidantes, antimicrobianas
+    y antiinflamatorias. Sin embargo, todavía es necesario realizar
+    más investigaciones para comprobar sus beneficios y seguridad.
+    </p>
+
+    <p>
+    En conclusión, la bugambilia representa un ejemplo de cómo
+    los conocimientos tradicionales sobre las plantas forman parte
+    de la cultura mexicana y pueden ser un punto de partida para
+    nuevas investigaciones científicas. Es importante valorar
+    estos conocimientos y utilizarlos con responsabilidad.
+    </p>
+</section>
+
+<section id="fuentes">
+    <h2>FUENTES BIBLIOGRÁFICAS</h2>
+
+    <ol>
+        <li>
+        Bougainvillea glabra Choisy: A comprehensive review on botany,
+        traditional uses, phytochemistry, pharmacology and toxicity.
+        (2021). Journal of Ethnopharmacology.
+        <br>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/32956758/"
+        target="_blank">Consultar artículo científico</a>
+        </li>
+
+        <li>
+        Investigación sobre Bougainvillea glabra y su potencial
+        fitoquímico y antimicrobiano.
+        <br>
+        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10620508/"
+        target="_blank">Consultar investigación</a>
+        </li>
+
+        <li>
+        Phylogeny and Taxonomic Synopsis of the Genus Bougainvillea.
+        Plants, 11(13), 1700.
+        <br>
+        <a href="https://www.mdpi.com/2223-7747/11/13/1700"
+        target="_blank">Consultar artículo botánico</a>
+        </li>
+
+        <li>
+        Royal Botanic Gardens, Kew. Plants of the World Online.
+        <br>
+        <a href="https://powo.science.kew.org/"
+        target="_blank">Consultar clasificación botánica</a>
+        </li>
+    </ol>
+</section>
+
+<section id="citar">
+    <h2>¿CÓMO CITAR ESTA PÁGINA?</h2>
+
+    <p>
+    Si deseas utilizar la información de esta página en una
+    investigación, tarea o trabajo escolar, puedes citarla
+    utilizando el siguiente formato basado en APA (7.ª edición):
+    </p>
+
+    <div class="nota">
+    Autor o institución. (2026).
+    <i>Bugambilia: Todo lo que debes saber.</i>
+    Página web educativa.
+    <br><br>
+    URL: [Agregar aquí el enlace de la página publicada].
+    </div>
+
+    <p>
+    Recuerda que si utilizas información de artículos científicos,
+    también debes citar directamente a sus autores originales.
+    </p>
+</section>
+
+<section id="comentarios">
+    <h2>PREGUNTAS Y COMENTARIOS</h2>
+
+    <p>
+    ¿Conoces algún otro uso de la bugambilia? ¿Tienes alguna
+    experiencia con esta planta o algún dato interesante?
+    ¡Comparte tus conocimientos!
+    </p>
+
+    <form id="formComentarios">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre"
+        placeholder="Escribe tu nombre" required>
+
+        <label for="comentario">Tu pregunta o comentario:</label>
+        <textarea id="comentario" rows="5"
+        placeholder="Comparte lo que sabes..." required></textarea>
+
+        <button type="submit">Publicar comentario</button>
+    </form>
+
+    <h3>Comentarios de los visitantes</h3>
+    <div id="listaComentarios">
+        <p>Aún no hay comentarios. ¡Sé el primero en participar!</p>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>BUGAMBILIA | Todo lo que debes saber</p>
+    <p>Conociendo la naturaleza y valorando la medicina tradicional.</p>
+    <p>© 2026 - Página educativa</p>
+</footer>
+
+<script>
+const formulario = document.getElementById("formComentarios");
+const lista = document.getElementById("listaComentarios");
+
+formulario.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const nombre = document.getElementById("nombre").value.trim();
+    const comentario = document.getElementById("comentario").value.trim();
+
+    if (!nombre || !comentario) return;
+
+    const nuevo = document.createElement("div");
+    nuevo.className = "comentario";
+
+    const autor = document.createElement("strong");
+    autor.textContent = nombre;
+
+    const texto = document.createElement("p");
+    texto.textContent = comentario;
+
+    nuevo.appendChild(autor);
+    nuevo.appendChild(texto);
+
+    if (lista.textContent.includes("Aún no hay comentarios")) {
+        lista.innerHTML = "";
+    }
+
+    lista.appendChild(nuevo);
+    formulario.reset();
+});
+</script>
+
+</body>
+</html>
